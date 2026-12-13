@@ -204,12 +204,45 @@
     </section>
 
     <section class="section contact-section" id="contact">
-      <div class="container">
+      <div class="container contact-grid">
         <div class="contact-info">
           <span class="section-kicker">تواصل معنا</span>
           <h2>نحن هنا<br /><span>لأجلك.</span></h2>
-          <p>بيانات التواصل غير منشورة في هذه النسخة من الموقع.</p>
+          <p>لديك سؤال عن خدماتنا؟ تفضّل بزيارتنا في مقرّنا.</p>
+
+          <div class="contact-detail">
+            <span class="detail-icon">⌖</span>
+            <span><small>مقرنا</small><strong>منبج مقابل الفندق مجوهرات الحنيفي</strong></span>
+          </div>
+
+          <div class="social-links">
+            <a href="#" aria-label="إنستغرام">ig</a>
+            <a href="#" aria-label="فيسبوك">f</a>
+            <a href="#" aria-label="واتساب">wa</a>
+          </div>
         </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>أرسل استفسارك</h3>
+          <p>الإرسال عبر البريد غير متاح حالياً.</p>
+
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" placeholder="اكتب اسمك" required />
+
+          <label for="email">البريد الإلكتروني</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required />
+
+          <label for="phone">رقم التواصل <span>(اختياري)</span></label>
+          <input id="phone" name="phone" type="tel" placeholder="+000 000 000 000" />
+
+          <label for="message">رسالتك</label>
+          <textarea id="message" name="message" rows="4" placeholder="كيف يمكننا مساعدتك؟" required></textarea>
+
+          <button class="button button-primary submit-button" type="submit" disabled>
+            إرسال عبر البريد <span>←</span>
+          </button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
